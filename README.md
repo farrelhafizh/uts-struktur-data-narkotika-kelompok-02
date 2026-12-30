@@ -147,7 +147,7 @@ pengurutan berdasarkan vonis, audit riwayat operasi, dan ekspor hasil ke CSV/TXT
 | Invariant (`validateInvariant()`) | `0 ≤ size ≤ kapasitas`; slot `0..size-1` tidak null; slot `size..kapasitas-1` null | `0 ≤ top ≤ kapasitas`; slot `0..top-1` tidak null; slot `top..kapasitas-1` null |
 
 Alasan pemilihan: [`docs/adr/ADR-001-pemilihan-struktur-data.md`](docs/adr/ADR-001-pemilihan-struktur-data.md).
-Alasan algoritma cari dan urut: [`docs/adr/ADR-002-algoritma-cari-dan-urut.md`](docs/adr/ADR-002-algoritma-cari-dan-urut.md).
+Alasan algoritma cari dan urut: [`docs/adr/ADR-002-algoritma-cari-dan-urut.md`](docs/adr/ADR-002-strategi-pencarian-dan-pengurutan.md).
 
 `java.util` hanya dipakai untuk kebutuhan non-struktur: `java.util.function.Predicate` / `Consumer`
 (kriteria pencarian dan tujuan impor). Input/output memakai `java.io` dan `java.nio.file`,
@@ -251,7 +251,7 @@ validateInvariant() kedua struktur: OK
 | Dokumen | Isi |
 |---|---|
 | [`docs/adr/ADR-001-pemilihan-struktur-data.md`](docs/adr/ADR-001-pemilihan-struktur-data.md) | alasan memilih array dinamis + Stack |
-| [`docs/adr/ADR-002-algoritma-cari-dan-urut.md`](docs/adr/ADR-002-algoritma-cari-dan-urut.md) | alasan linear search, insertion sort, dan searchPreserve |
+| [`docs/adr/ADR-002-algoritma-cari-dan-urut.md`](docs/adr/ADR-002-strategi-pencarian-dan-pengurutan.md) | alasan linear search, insertion sort, dan searchPreserve |
 | [`docs/analisis-kompleksitas.md`](docs/analisis-kompleksitas.md) | Big-O semua operasi dan data empiris |
 | [`docs/skenario-uji.md`](docs/skenario-uji.md) | 7 skenario uji wajib |
 | [`docs/trace/`](docs/trace/) | trace manual |
